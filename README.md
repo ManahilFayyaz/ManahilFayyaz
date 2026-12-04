@@ -26,4 +26,4 @@ Computer Engineering graduate (COMSATS University Islamabad, 2026) with Red Team
 - **Final Year Project:** task offloading and load balancing for IoT edge networks
 
 ## 📫 Connect
-[LinkedIn](www.linkedin.com/in/manahil-fayyaz-970a9a221) · [Email](mailto:manahilfayyaz24@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/manahil-fayyaz-970a9a221) · [Email](mailto:manahilfayyaz24@gmail.com)
